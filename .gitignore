@@ -1,0 +1,3 @@
+.projectgit/
+node_modules/
+*.log
